@@ -1,0 +1,3 @@
+-- Seed data for your project.
+-- This file is applied to preview environments automatically.
+-- Add INSERT statements here to populate preview databases with test data.

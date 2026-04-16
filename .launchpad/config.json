@@ -1,0 +1,31 @@
+{
+  "version": "0.1.0",
+  "project_id": "PLACEHOLDER_PROJECT_ID",
+  "template": "nextjs-supabase-prisma",
+  "template_version": "1.0.0",
+  "created_at": "2026-04-16T00:00:00.000Z",
+  "environments": {
+    "preview": {
+      "db_provider": "supabase",
+      "db_project_id": "PLACEHOLDER_STAGING_REF",
+      "db_strategy": "isolated_schema"
+    },
+    "staging": {
+      "db_provider": "supabase",
+      "db_project_id": "PLACEHOLDER_STAGING_REF",
+      "db_schema": "public"
+    },
+    "production": {
+      "db_provider": "supabase",
+      "db_project_id": "PLACEHOLDER_PROD_REF",
+      "db_schema": "public"
+    }
+  },
+  "extensions": [],
+  "managed_files": [
+    "CLAUDE.md",
+    ".launchpad/config.json",
+    "vercel.json"
+  ],
+  "claude_md_platform_hash": "sha256:f4fd3363c4b5685bfe1944480870d1b582fafa64d22478ebd0d835496c90b855"
+}
